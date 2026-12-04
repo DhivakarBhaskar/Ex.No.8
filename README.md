@@ -43,7 +43,11 @@ To analyse reference images, create basic and detailed text prompts, generate im
 | Texture | Individual fur strands, snowflakes, snow-covered branches |
 | Style and mood | Photorealistic wildlife photography; quiet, natural, wintry |
 
-Add the original reference image as `images/reference/fox-reference.png`.
+### Reference image
+
+![Red fox standing in snow](https://commons.wikimedia.org/wiki/Special:FilePath/Vulpes_vulpes_standing_in_snow.jpg?width=1200)
+
+Source: [Wikimedia Commons — Red Fox (Vulpes vulpes)](https://commons.wikimedia.org/wiki/File:Vulpes_vulpes_standing_in_snow.jpg). Public-domain image from the U.S. Fish & Wildlife Service archive.
 
 ## 2. Basic prompt
 
@@ -119,7 +123,11 @@ Record the actual differences and chosen revision in `observations/generation-lo
 | Texture | Rippling water, wet rocks, layered clouds |
 | Style and mood | Photorealistic landscape photography; peaceful and cinematic |
 
-Add the original reference image as `images/reference/sunset-reference.png`.
+### Reference image
+
+![Waves crashing on rocks at sunset](https://commons.wikimedia.org/wiki/Special:FilePath/Waves_crashing_on_rocks_at_bay_shore_at_sunset_%287611313822%29.jpg?width=1200)
+
+Source: [Wikimedia Commons — Waves crashing on rocks at bay shore at sunset](https://commons.wikimedia.org/wiki/File:Waves_crashing_on_rocks_at_bay_shore_at_sunset_%287611313822%29.jpg). Licensed CC0 1.0 (public-domain dedication).
 
 ## 2. Basic prompt
 
