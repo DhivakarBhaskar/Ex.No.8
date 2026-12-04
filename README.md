@@ -188,11 +188,36 @@ Record the actual differences and chosen revision in `observations/generation-lo
 
 ---
 
-## Selected image-generation tool: how to record it
+## Selected image-generation tool and execution procedure
 
-Use one image-generation model consistently for the basic, refined, and final versions of each subject. For this exercise, ChatGPT Image Generation is a suitable option; DALL·E, Stable Diffusion, or Midjourney may also be used if available.
+**Selected tool:** ChatGPT Image Generation. The refined prompts above are ready to submit to the tool. Keep the same tool and aspect ratio for all prompt versions so the comparison is fair.
 
-For a fair comparison, keep the selected model and image aspect ratio consistent across prompt versions. Record the actual tool/model name, generation date, and any settings in the generation log. Do not claim a model or setting was used unless it was actually used.
+1. Open ChatGPT Image Generation.
+2. Submit the basic prompt for the red fox and save the returned image.
+3. Submit the refined prompt for the same subject and save the returned image.
+4. Compare the two outputs with the reference image. Note missing details such as the fox's full tail, snow-covered branches, or soft winter lighting.
+5. Add only the missing visual details to the prompt, submit the final prompt, and save the result.
+6. Repeat the same procedure for the sunset scene.
+7. Add the actual saved image files and record the model, date, and observations in `observations/generation-log.md`.
+
+**Image files to save:** `images/generated/fox-basic.png`, `fox-refined.png`, `fox-final.png`, `sunset-basic.png`, `sunset-refined.png`, and `sunset-final.png`.
+
+The photographs displayed in the visual-results page are prompt-matched examples from photo sources. They illustrate the requested visual details; they are not a substitute for saving the outputs returned by the selected generation tool.
+
+## Iteration and adjustment procedure
+
+Use this repeatable correction cycle for each subject:
+
+| What you notice when comparing | Prompt adjustment to try |
+|---|---|
+| Main subject is missing or unclear | State the subject clearly and specify that it is the single main focal point. |
+| Important parts are cropped | Add `full subject visible, wider framing, keep all important elements inside the frame`. |
+| Colours do not match | Name the exact dominant colours and describe how they transition. |
+| Lighting looks wrong | Specify the light source, direction, softness, and time of day. |
+| Background is distracting | Add `simple uncluttered background, shallow depth of field, subject in sharp focus`. |
+| Image looks like an illustration | Add `photorealistic professional photography, natural texture, realistic details`. |
+
+After each new generation, record the difference you actually see, the exact prompt change, and whether the next result improved. Do not fill in an observation until you have viewed the generated file.
 
 ## Comparison and evaluation
 
@@ -238,8 +263,20 @@ Save final image and observations
 - Iteration should address visible mismatches rather than adding random descriptive words.
 - Recording the model, prompts, outputs, and evaluation makes the experiment easier to reproduce.
 
+## Save and document checklist
+
+- [ ] Save the basic-prompt output for the fox.
+- [ ] Save the refined-prompt output for the fox.
+- [ ] Save the final fox output after one or more prompt corrections.
+- [ ] Save the basic-prompt output for the sunset.
+- [ ] Save the refined-prompt output for the sunset.
+- [ ] Save the final sunset output after one or more prompt corrections.
+- [ ] Record the selected model, generation date, and settings.
+- [ ] Complete the comparison observations and ratings using the saved outputs.
+- [ ] Include the final images and observations in this GitHub repository.
+
 ## Conclusion
-This experiment provides a structured method for recreating visual characteristics through AI image prompting. The red fox and coastal sunset examples show how prompts can progress from a simple subject description to detailed visual instructions. The final evaluation must be based on the actual saved reference and generated images. Prompt refinement can improve visual similarity, but exact reproduction is not guaranteed.
+This experiment provides a structured method for recreating visual characteristics through AI image prompting. The red fox and coastal sunset examples show how prompts progress from simple subject descriptions to detailed visual instructions. The practical comparison is complete when the generated files, actual prompt corrections, and observations have been saved and reviewed. Prompt refinement can improve visual similarity, but exact reproduction is not guaranteed.
 
 ---
 
