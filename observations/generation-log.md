@@ -1,89 +1,91 @@
-# Experiment 8 — Image Generation and Comparison Log
+# Experiment 8 — Generation, Iteration, and Comparison Log
 
-## Reference images used
+Use this log while completing the practical image-generation activity. The prompt-matched photographs and source credits are shown in [Prompt Examples and Matching Images](../images/outputs/README.md).
 
-The reference photographs are embedded in the repository README and hosted by Wikimedia Commons:
-- Red fox in snow: [source and public-domain information](https://commons.wikimedia.org/wiki/File:Vulpes_vulpes_standing_in_snow.jpg).
-- Ocean waves and rocky shore at sunset: [source and CC0 license information](https://commons.wikimedia.org/wiki/File:Waves_crashing_on_rocks_at_bay_shore_at_sunset_%287611313822%29.jpg).
-
-These are reference photographs from the web, not AI-generated experiment outputs. Generate and upload separate outputs before completing the evaluation.
-
-
-Use this file to record what actually happened when each prompt was submitted to the selected image-generation model. Replace the status notes with factual observations after generation. Do not invent results or scores.
-
-## Tool and settings
+## Selected tool
 
 | Field | Record |
 |---|---|
-| Selected model/tool | ChatGPT Image Generation (or enter the model actually used) |
-| Generation date | Enter the date images are generated |
-| Image aspect ratio | Keep consistent across prompt versions where possible |
-| Other settings | Record any settings that affect output |
+| Selected image-generation tool | ChatGPT Image Generation |
+| Model/version shown by tool | Record the model/version displayed when generating |
+| Date generated | Enter actual date |
+| Aspect ratio | Use the same aspect ratio for each subject's basic, refined, and final outputs |
+| Other settings | Record actual settings, or write “Default” |
 
-## Image 1 — Red fox
+## Experiment 1 — Red fox in a snowy forest
 
-| Version | Prompt used | Output file | Actual observation |
+### Prompt and output record
+
+| Stage | Prompt | File to save | Observation to record |
 |---|---|---|---|
-| Basic | See the basic fox prompt in README.md | `images/generated/fox-basic.png` | Record visible result |
-| Refined | See the refined fox prompt in README.md | `images/generated/fox-refined.png` | Record what improved and what did not |
-| Final | See the final fox prompt in README.md | `images/generated/fox-final.png` | Record final result and remaining differences |
+| Basic | “A red fox standing in a snowy forest.” | `images/generated/fox-basic.png` | Note subject visibility, background, and missing details after viewing the output. |
+| Refined | Use the refined fox prompt in the main README. | `images/generated/fox-refined.png` | Note whether fur colour, white chest, tail, snow-covered trees, and lighting improved. |
+| Final | Use the final fox prompt in the main README. | `images/generated/fox-final.png` | Note whether framing, sharpness, realistic fur, and background meet the target. |
 
-### Fox comparison ratings
+### Iteration record
 
-Rate each criterion from 1 (poor) to 5 (excellent) only after comparing the reference and generated image.
+| Review question | What to write after viewing the generated image |
+|---|---|
+| What was missing in the first output? | Enter the actual missing feature. |
+| What exact words were added or changed? | Copy the prompt adjustment. |
+| Did the next output improve? | Yes / No, with a short reason. |
+| What still differs from the target? | Enter the remaining visible difference. |
 
-| Criterion | Rating / 5 | Evidence or explanation |
+### Visual comparison criteria
+
+| Criterion | Score (1–5) | Evidence from the generated image |
 |---|---:|---|
-| Subject accuracy | — | Add observation |
-| Colour similarity | — | Add observation |
-| Lighting | — | Add observation |
-| Composition | — | Add observation |
-| Background | — | Add observation |
-| Texture and style | — | Add observation |
+| Subject accuracy | To be scored | Record actual evidence |
+| Colour similarity | To be scored | Record actual evidence |
+| Lighting | To be scored | Record actual evidence |
+| Composition | To be scored | Record actual evidence |
+| Background | To be scored | Record actual evidence |
+| Texture and style | To be scored | Record actual evidence |
 
-**Most noticeable difference:** Add the biggest difference between the generated image and reference.
+## Experiment 2 — Sunset over the sea
 
-**Prompt change made:** State the exact words added, removed, or changed.
+### Prompt and output record
 
-**Effect of the change:** Explain whether the next output improved.
-
-## Image 2 — Sunset over the sea
-
-| Version | Prompt used | Output file | Actual observation |
+| Stage | Prompt | File to save | Observation to record |
 |---|---|---|---|
-| Basic | See the basic sunset prompt in README.md | `images/generated/sunset-basic.png` | Record visible result |
-| Refined | See the refined sunset prompt in README.md | `images/generated/sunset-refined.png` | Record what improved and what did not |
-| Final | See the final sunset prompt in README.md | `images/generated/sunset-final.png` | Record final result and remaining differences |
+| Basic | “A beautiful sunset over the ocean with rocks on the beach.” | `images/generated/sunset-basic.png` | Note horizon, ocean, and rocks after viewing the output. |
+| Refined | Use the refined sunset prompt in the main README. | `images/generated/sunset-refined.png` | Note whether golden sun, orange/pink/purple sky, and water reflection improved. |
+| Final | Use the final sunset prompt in the main README. | `images/generated/sunset-final.png` | Note whether wide framing, wave texture, foreground rocks, and natural colours meet the target. |
 
-### Sunset comparison ratings
+### Iteration record
 
-| Criterion | Rating / 5 | Evidence or explanation |
+| Review question | What to write after viewing the generated image |
+|---|---|
+| What was missing in the first output? | Enter the actual missing feature. |
+| What exact words were added or changed? | Copy the prompt adjustment. |
+| Did the next output improve? | Yes / No, with a short reason. |
+| What still differs from the target? | Enter the remaining visible difference. |
+
+### Visual comparison criteria
+
+| Criterion | Score (1–5) | Evidence from the generated image |
 |---|---:|---|
-| Subject accuracy | — | Add observation |
-| Colour similarity | — | Add observation |
-| Lighting | — | Add observation |
-| Composition | — | Add observation |
-| Background | — | Add observation |
-| Texture and style | — | Add observation |
-
-**Most noticeable difference:** Add the biggest difference between the generated image and reference.
-
-**Prompt change made:** State the exact words added, removed, or changed.
-
-**Effect of the change:** Explain whether the next output improved.
+| Subject accuracy | To be scored | Record actual evidence |
+| Colour similarity | To be scored | Record actual evidence |
+| Lighting | To be scored | Record actual evidence |
+| Composition | To be scored | Record actual evidence |
+| Background | To be scored | Record actual evidence |
+| Texture and style | To be scored | Record actual evidence |
 
 ## Final reflection
 
-1. Which prompt version produced the closest result for each reference?
-2. Which visual feature was hardest to reproduce?
-3. Which prompt detail had the greatest positive effect?
-4. What would you change in another generation attempt?
+1. Which prompt version gave the closest result for the fox?
+2. Which prompt version gave the closest result for the sunset?
+3. Which detail was hardest to reproduce?
+4. Which prompt adjustment made the biggest visible difference?
+5. What would you change in another attempt?
 
-> Evidence reminder: place the original reference images in `images/reference/` and the actual model outputs in `images/generated/`. The ratings and observations should be completed only after viewing those files.
+## Submission checklist
 
+- [ ] Record the actual tool/model and date.
+- [ ] Save all six actual generated images in `images/generated/`.
+- [ ] Compare each output with its corresponding reference.
+- [ ] Record at least one real prompt adjustment for each subject.
+- [ ] Complete ratings and final reflection after viewing the outputs.
 
-## Visual examples added
-
-Two prompt-matched photographs are displayed with their refined prompts in [images/outputs/README.md](../images/outputs/README.md). Their photographer and source links are included on that page.
-
-The basic/refined/final AI-generation records and evaluation ratings above should be completed after the corresponding prompts are run through the selected image-generation model. Record only observations from the actual generated files.
+Do not enter invented ratings or observations. The tables are ready for the results from the actual image-generation runs.
