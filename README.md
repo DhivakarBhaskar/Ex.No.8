@@ -2,48 +2,48 @@
 
 <p align="center">
   <strong>AI Image Generation • Prompt Engineering • Visual Comparison</strong><br/>
-  <em>Turning visual observations into detailed, reproducible prompts</em>
+  <em>From visual observation to prompt refinement and evaluation</em>
 </p>
 
 ---
 
 ## Aim
-
-To select two images and reproduce their key visual characteristics using text-to-image prompts. This experiment demonstrates how observation, prompt construction, refinement, and comparison can improve the relevance and quality of AI-generated images.
+To analyse reference images, create basic and detailed text prompts, generate images with an AI image-generation tool, and iteratively refine prompts by comparing generated outputs with the references.
 
 ## Objectives
+- Identify subject, background, colours, lighting, composition, textures, and visual style.
+- Build prompts progressively from basic descriptions to detailed instructions.
+- Select and document an image-generation model.
+- Compare generated images with reference images using consistent criteria.
+- Record prompt changes, observations, and final outputs.
 
-- Identify the subject, setting, composition, lighting, colours, textures, and visual style of a reference image.
-- Write a simple prompt and progressively improve it with specific visual details.
-- Generate an image using an AI image-generation tool.
-- Compare the generated result with the reference and identify possible improvements.
-- Document the prompts and observations in a reproducible format.
-
-## Tools and Technologies
-
-| Tool | Purpose |
+## Tools
+| Tool | Use |
 |---|---|
-| ChatGPT | Analyse visual details and refine prompts |
-| AI image generation | Generate images from text prompts |
-| GitHub | Document prompts, outputs, and observations |
-| Markdown | Structure the experiment report |
+| ChatGPT | Visual analysis and prompt refinement |
+| ChatGPT Image Generation / DALL·E or another selected text-to-image model | Generate images from prompts |
+| GitHub | Store prompts, outputs, and experiment observations |
+| Markdown | Maintain the experiment record |
+
+**Reproducibility note:** The prompts and evaluation guidance below are prepared for this experiment. A prompt description is not proof that an image was generated. Save the actual reference and generated image files in the `images/` folders and update the generation log with the model and observed results after running the prompts. Do not label an expected result as an observed result.
 
 ---
 
-# Image 1 — Red Fox in a Snowy Forest
+# Experiment 1 — Red Fox in a Snowy Forest
 
-## 1. Visual analysis
+## 1. Examine the reference image
 
-| Attribute | Observation |
+| Visual feature | Details to look for |
 |---|---|
 | Main subject | A red fox standing in snow |
-| Environment | Snow-covered woodland with evergreen trees |
-| Colours | Warm orange and russet fur against cool white, grey, and muted green |
+| Environment | Snow-covered woodland and evergreen trees |
+| Main colours | Russet-orange fur, white snow, grey background, muted green trees |
 | Lighting | Soft, diffused winter daylight |
-| Composition | Full-body fox near the centre, facing the viewer |
-| Texture | Detailed fur, snowflakes, and snow-covered branches |
-| Style | Realistic wildlife photography |
-| Mood | Quiet, natural, and wintry |
+| Composition | Full-body fox, preferably near the centre and facing the viewer |
+| Texture | Individual fur strands, snowflakes, snow-covered branches |
+| Style and mood | Photorealistic wildlife photography; quiet, natural, wintry |
+
+Add the original reference image as `images/reference/fox-reference.png`.
 
 ## 2. Basic prompt
 
@@ -77,37 +77,49 @@ professional wildlife-photography composition. Keep the scene
 natural and avoid illustration or cartoon styling.
 ```
 
-## 5. Generation result and observations
+## 5. Generation and iteration plan
 
-The generated result depicts a full-body red fox in a snowy woodland. The warm orange coat contrasts with the cool forest background. The fox is clearly visible, with detailed fur, a white chest, dark legs, and a bushy tail.
+| Version | Prompt change | What to evaluate |
+|---|---|---|
+| Basic | Subject and setting only | Does the result contain a fox and snowy forest? |
+| Refined | Added fur colour, eyes, tail, trees, and lighting | Are the fox's features and environment clearer? |
+| Final | Added camera framing, focus, atmosphere, and realism constraints | Is the subject complete, well-lit, and photograph-like? |
 
-**Observed strengths**
-- The main subject and winter setting are clear.
-- The orange-and-white colour contrast is prominent.
-- The composition keeps the fox as the focal point.
-- The background blur helps separate the subject from the forest.
+**Expected visual checks (not a claim of a generated result):**
+- The fox should be the clear focal point.
+- Orange fur should contrast with the cool snow and forest.
+- The full body and bushy tail should remain inside the frame.
+- The background should support the subject without distracting from it.
 
-**Possible refinement**
-- Adjust the fox's position and scale to match a particular reference image more closely.
-- Control the number and placement of snow-covered branches.
-- Match the reference camera angle and background depth more precisely.
+Save the actual outputs as:
+- `images/generated/fox-basic.png`
+- `images/generated/fox-refined.png`
+- `images/generated/fox-final.png`
+
+## 6. Iteration notes
+If the fox is cropped, add: `full body visible, entire tail inside the frame, wider composition`.
+If the fur looks illustrated, add: `natural wildlife photography, realistic individual fur strands, no illustration`.
+If the background is too busy, add: `softly blurred distant forest, uncluttered background`.
+
+Record the actual differences and chosen revision in `observations/generation-log.md`.
 
 ---
 
-# Image 2 — Sunset Over the Sea
+# Experiment 2 — Sunset Over the Sea
 
-## 1. Visual analysis
+## 1. Examine the reference image
 
-| Attribute | Observation |
+| Visual feature | Details to look for |
 |---|---|
 | Main subject | Sun setting over the ocean |
-| Environment | Rocky beach and open sea |
-| Colours | Orange and golden sunlight with pink, purple, and blue sky tones |
-| Lighting | Low-angle sunset light with reflections on the water |
-| Composition | Horizon across the middle, sun near the centre |
-| Texture | Rippling water, wet rocks, and layered clouds |
-| Style | Realistic landscape photography |
-| Mood | Peaceful, warm, and cinematic |
+| Environment | Open sea and rocky shoreline |
+| Main colours | Gold, orange, coral, pink, violet, and cooler blue tones |
+| Lighting | Low-angle sunset light and reflection on the water |
+| Composition | Wide landscape, visible horizon, sun near the centre |
+| Texture | Rippling water, wet rocks, layered clouds |
+| Style and mood | Photorealistic landscape photography; peaceful and cinematic |
+
+Add the original reference image as `images/reference/sunset-reference.png`.
 
 ## 2. Basic prompt
 
@@ -140,60 +152,90 @@ Preserve a peaceful cinematic atmosphere without adding people,
 buildings, or text.
 ```
 
-## 5. Generation result and observations
+## 5. Generation and iteration plan
 
-The sunset concept is represented as a warm coastal scene with a bright sun, layered colourful clouds, ocean reflections, and dark foreground rocks.
+| Version | Prompt change | What to evaluate |
+|---|---|---|
+| Basic | Sunset, ocean, and beach rocks | Are the main scene elements present? |
+| Refined | Added sky colours, sun, and reflection | Are colour and lighting more controlled? |
+| Final | Added foreground placement, wave texture, wide framing, and style | Does the result have depth and a coherent photographic look? |
 
-**Observed strengths**
-- The sun and its reflection create a clear focal point.
-- Warm sky colours contrast with the darker foreground.
-- Rocks add depth and help frame the composition.
-- The prompt specifies the horizon, lighting, and water texture.
+**Expected visual checks (not a claim of a generated result):**
+- The sun should be near the ocean horizon.
+- A visible reflection should lead from the sun toward the foreground.
+- Warm sky colours should transition naturally into cooler tones.
+- Foreground rocks should add depth without hiding the sea.
 
-**Possible refinement**
-- Specify the exact cloud arrangement and horizon height.
-- Reduce colour saturation if the result looks less natural than the reference.
-- Adjust wave size and rock placement to improve composition matching.
+Save the actual outputs as:
+- `images/generated/sunset-basic.png`
+- `images/generated/sunset-refined.png`
+- `images/generated/sunset-final.png`
+
+## 6. Iteration notes
+If the sun is too high, add: `sun just above the ocean horizon`.
+If colours are oversaturated, add: `natural sunset colours, realistic exposure, subtle colour transitions`.
+If the reflection is missing, add: `long, clearly visible golden reflection extending from the sun toward the viewer`.
+
+Record the actual differences and chosen revision in `observations/generation-log.md`.
 
 ---
 
+## Selected image-generation tool: how to record it
+
+Use one image-generation model consistently for the basic, refined, and final versions of each subject. For this exercise, ChatGPT Image Generation is a suitable option; DALL·E, Stable Diffusion, or Midjourney may also be used if available.
+
+For a fair comparison, keep the selected model and image aspect ratio consistent across prompt versions. Record the actual tool/model name, generation date, and any settings in the generation log. Do not claim a model or setting was used unless it was actually used.
+
+## Comparison and evaluation
+
+Compare each generated image with its own reference image. Use the same criteria for both experiments.
+
+| Criterion | Questions to ask |
+|---|---|
+| Subject accuracy | Is the main subject correct and clearly visible? |
+| Colour similarity | Are the main colours and their balance similar? |
+| Lighting | Does the light direction, softness, and intensity match? |
+| Composition | Are subject position, scale, viewpoint, and framing similar? |
+| Background | Are the setting and background elements represented? |
+| Texture and style | Do fur, water, snow, clouds, and photographic style look convincing? |
+
+Suggested rating scale: **1 = poor, 2 = fair, 3 = good, 4 = very good, 5 = excellent.** Give ratings only after viewing the actual reference and generated output. The comparison log includes a table for recording these scores.
+
 ## Prompt refinement workflow
 
-1. Observe the reference image before writing the prompt.
-2. Identify the subject, background, colours, lighting, texture, and composition.
-3. Write a short basic prompt describing the main subject.
-4. Add visual details to create a refined prompt.
-5. Specify the desired medium and style, such as photorealistic wildlife or landscape photography.
-6. Generate the image using an image-generation model.
-7. Compare the result with the reference and note similarities and differences.
-8. Refine the prompt and generate again if closer matching is required.
-
-## Comparison summary
-
-| Criteria | Image 1: Red fox | Image 2: Sunset |
-|---|---|---|
-| Subject clarity | Fox is the main focal point | Sun and ocean are the focal point |
-| Colour matching | Warm fur against cool snow | Warm sky against cool sea |
-| Lighting | Soft winter daylight | Golden sunset light |
-| Composition | Full-body wildlife portrait | Wide coastal landscape |
-| Important details | Fur, snow, branches, eyes | Clouds, reflection, rocks, waves |
-| Main refinement | Subject position and forest details | Cloud arrangement and colour balance |
+```text
+Reference image
+      ↓
+Visual analysis
+      ↓
+Basic prompt
+      ↓
+Refined prompt
+      ↓
+Generate image with selected model
+      ↓
+Compare output with reference
+      ↓
+Identify mismatches
+      ↓
+Improve prompt and generate again
+      ↓
+Save final image and observations
+```
 
 ## Key learning outcomes
-
-- Specific visual descriptions produce more controlled image-generation results than short generic prompts.
-- Lighting, colour, composition, and texture are important prompt details.
-- Describing the subject alone is not enough; the environment and camera composition also matter.
-- Prompt refinement is an iterative process.
-- A generated image may capture the overall concept without reproducing every detail of a reference image exactly.
+- A prompt that names only the subject gives the model less visual guidance.
+- Details about colour, lighting, composition, texture, and style make the instruction more specific.
+- The generated result may capture the overall idea without matching the reference exactly.
+- Iteration should address visible mismatches rather than adding random descriptive words.
+- Recording the model, prompts, outputs, and evaluation makes the experiment easier to reproduce.
 
 ## Conclusion
-
-This experiment demonstrates how prompt engineering can guide AI image generation. Two different visual subjects—a red fox in a snowy forest and a sunset over the sea—were analysed and described through basic, refined, and final prompts. Breaking an image into visual attributes makes prompts more precise and helps explain why a generated result looks the way it does. Comparing the output against the reference also identifies areas for further refinement. Exact reproduction is not guaranteed, but careful observation and iterative prompting can improve visual similarity.
+This experiment provides a structured method for recreating visual characteristics through AI image prompting. The red fox and coastal sunset examples show how prompts can progress from a simple subject description to detailed visual instructions. The final evaluation must be based on the actual saved reference and generated images. Prompt refinement can improve visual similarity, but exact reproduction is not guaranteed.
 
 ---
 
 <p align="center">
-  <strong>Experiment 8 — Completed Documentation</strong><br/>
-  <sub>AI Image Generation • Prompt Engineering • Visual Analysis</sub>
+  <strong>Experiment 8 — Prompt Engineering and Image Reproduction</strong><br/>
+  <sub>Visual Analysis • Text-to-Image Generation • Iterative Evaluation</sub>
 </p>
