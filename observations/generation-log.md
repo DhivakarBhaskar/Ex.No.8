@@ -1,5 +1,14 @@
 # Experiment 8 — Image Generation and Comparison Log
 
+## Reference images used
+
+The reference photographs are embedded in the repository README and hosted by Wikimedia Commons:
+- Red fox in snow: [source and public-domain information](https://commons.wikimedia.org/wiki/File:Vulpes_vulpes_standing_in_snow.jpg).
+- Ocean waves and rocky shore at sunset: [source and CC0 license information](https://commons.wikimedia.org/wiki/File:Waves_crashing_on_rocks_at_bay_shore_at_sunset_%287611313822%29.jpg).
+
+These are reference photographs from the web, not AI-generated experiment outputs. Generate and upload separate outputs before completing the evaluation.
+
+
 Use this file to record what actually happened when each prompt was submitted to the selected image-generation model. Replace the status notes with factual observations after generation. Do not invent results or scores.
 
 ## Tool and settings
