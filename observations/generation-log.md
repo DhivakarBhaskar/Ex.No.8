@@ -80,3 +80,15 @@ Rate each criterion from 1 (poor) to 5 (excellent) only after comparing the refe
 4. What would you change in another generation attempt?
 
 > Evidence reminder: place the original reference images in `images/reference/` and the actual model outputs in `images/generated/`. The ratings and observations should be completed only after viewing those files.
+
+
+## Web-sourced visual examples added
+
+Image generation was unavailable during this update. Two externally hosted photographs have been added as prompt-matched visual examples in [images/outputs/README.md](../images/outputs/README.md).
+
+| Experiment | Visual example | Status |
+|---|---|---|
+| Red fox in snowy forest | Pexels photograph by Jeffry Surianto | Web-sourced example; not AI-generated |
+| Sunset over the sea | Unsplash photograph by Eduardo Goody | Web-sourced example; not AI-generated |
+
+These photographs must not be scored as AI-generated outputs. The model-generated output rows above remain pending until the prompts are run through an image-generation model and the actual files are saved.
