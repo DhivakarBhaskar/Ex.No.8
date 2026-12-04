@@ -30,3 +30,8 @@ images/
 ```
 
 Use PNG or JPG files and keep filenames consistent with the generation log. Do not present reference photographs sourced from the web as AI-generated outputs. Add actual generated files only after running the prompts, and record the model and observations honestly.
+
+
+## Prompt-matched web examples
+
+For visual reference only, two separately sourced photographs are displayed in [outputs/README.md](outputs/README.md). They are **not AI-generated outputs**. Please retain the source credits and license links when reusing them.
