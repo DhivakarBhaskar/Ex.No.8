@@ -173,7 +173,7 @@ unreadable text or exaggerated lighting effects.
 
 ### Reference image — Pexels
 
-![Street café at night reference image](https://images.unsplash.com/photo-38115634/pexels-photo-38115634/free-photo-of-cozy-nighttime-street-cafe-with-warm-lighting.jpeg?auto=compress&dpr=1&h=1200&w=1600)
+![Street café at night reference image](https://images.pexels.com/photos/38115634/pexels-photo-38115634/free-photo-of-cozy-nighttime-street-cafe-with-warm-lighting.jpeg?auto=compress&cs=tinysrgb&w=1600)
 
 ### Additional visual reference — Unsplash
 
