@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#eaf4ff"/><stop offset="1" stop-color="#f8fbff"/></linearGradient></defs>
+<rect width="1200" height="620" rx="24" fill="url(#bg)"/>
+<text x="600" y="58" text-anchor="middle" font-family="Arial" font-size="34" font-weight="700" fill="#102b50">EX.NO.8 — IMAGE PROMPT GENERATION</text>
+<text x="600" y="91" text-anchor="middle" font-family="Arial" font-size="18" fill="#47617d">Prompt progression storyboard · basic → refined → final</text>
+<g font-family="Arial">
+<text x="54" y="150" font-size="25" font-weight="700" fill="#145da0">Experiment 1 · Red fox in a snowy forest</text>
+<g transform="translate(54 175)">
+<rect width="330" height="155" rx="14" fill="#dceeff" stroke="#8ab8e6"/><text x="165" y="38" text-anchor="middle" font-size="19" font-weight="700" fill="#163a60">BASIC</text><text x="165" y="82" text-anchor="middle" font-size="17" fill="#163a60">“A red fox in snow.”</text><text x="165" y="117" text-anchor="middle" font-size="14" fill="#47617d">Subject + setting</text>
+<path d="M345 78h40m-12 -10 12 10 -12 10" fill="none" stroke="#315c88" stroke-width="4"/>
+<rect x="400" width="330" height="155" rx="14" fill="#dceeff" stroke="#8ab8e6"/><text x="565" y="38" text-anchor="middle" font-size="19" font-weight="700" fill="#163a60">REFINED</text><text x="565" y="82" text-anchor="middle" font-size="17" fill="#163a60">“Orange fur, white chest,</text><text x="565" y="107" text-anchor="middle" font-size="17" fill="#163a60">snowy evergreens, soft light.”</text><text x="565" y="136" text-anchor="middle" font-size="14" fill="#47617d">Add visual attributes</text>
+<path d="M745 78h40m-12 -10 12 10 -12 10" fill="none" stroke="#315c88" stroke-width="4"/>
+<rect x="800" width="292" height="155" rx="14" fill="#e3f5e8" stroke="#8dc69b"/><text x="946" y="38" text-anchor="middle" font-size="19" font-weight="700" fill="#205b35">FINAL</text><text x="946" y="82" text-anchor="middle" font-size="17" fill="#205b35">Photorealistic wildlife</text><text x="946" y="107" text-anchor="middle" font-size="17" fill="#205b35">photo, full body, sharp</text><text x="946" y="132" text-anchor="middle" font-size="17" fill="#205b35">focus, natural winter light</text>
+</g>
+<text x="54" y="390" font-size="25" font-weight="700" fill="#187344">Experiment 2 · Sunset over the sea</text>
+<g transform="translate(54 415)">
+<rect width="330" height="155" rx="14" fill="#fff0df" stroke="#e5b77f"/><text x="165" y="38" text-anchor="middle" font-size="19" font-weight="700" fill="#774318">BASIC</text><text x="165" y="82" text-anchor="middle" font-size="17" fill="#774318">“A sunset over the sea.”</text><text x="165" y="117" text-anchor="middle" font-size="14" fill="#936b48">Subject + setting</text>
+<path d="M345 78h40m-12 -10 12 10 -12 10" fill="none" stroke="#9b6a35" stroke-width="4"/>
+<rect x="400" width="330" height="155" rx="14" fill="#fff0df" stroke="#e5b77f"/><text x="565" y="38" text-anchor="middle" font-size="19" font-weight="700" fill="#774318">REFINED</text><text x="565" y="82" text-anchor="middle" font-size="17" fill="#774318">“Golden sun, orange-pink</text><text x="565" y="107" text-anchor="middle" font-size="17" fill="#774318">clouds, ocean reflection.”</text><text x="565" y="136" text-anchor="middle" font-size="14" fill="#936b48">Add colour + lighting</text>
+<path d="M745 78h40m-12 -10 12 10 -12 10" fill="none" stroke="#9b6a35" stroke-width="4"/>
+<rect x="800" width="292" height="155" rx="14" fill="#e3f5e8" stroke="#8dc69b"/><text x="946" y="38" text-anchor="middle" font-size="19" font-weight="700" fill="#205b35">FINAL</text><text x="946" y="82" text-anchor="middle" font-size="17" fill="#205b35">Cinematic coastal photo,</text><text x="946" y="107" text-anchor="middle" font-size="17" fill="#205b35">layered clouds, wet rocks,</text><text x="946" y="132" text-anchor="middle" font-size="17" fill="#205b35">waves, realistic exposure</text>
+</g>
+<text x="600" y="602" text-anchor="middle" font-family="Arial" font-size="14" fill="#60758b">Planning graphic only — not a generated image or a record of measured results.</text>
+</g></svg>
