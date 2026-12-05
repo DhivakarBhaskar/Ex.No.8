@@ -302,6 +302,6 @@ The storyboard summarizes how each experiment moves from a short subject descrip
 
 ## Generated-image evidence status
 
-A standalone red-fox image was generated during this update, but the image-generation output is not yet stored as a repository file. The generated sunset image and the six basic/refined/final stage files are also not present as verified repository assets. Therefore, this README does not claim that all six outputs have been generated.
+No AI-generated output image is currently verified as committed in this repository. The reference photographs and prompt-progression storyboard are supporting material only; they are not generated experiment results. The six output slots and exact prompts are organized in [`images/generated/README.md`](images/generated/README.md).
 
-When the image files are added, embed them here and complete the comparison log using the actual results. Do not treat the storyboard or reference photographs as AI-generated outputs.
+After generating each image, save it using the exact filename in [`images/generated/README.md`](images/generated/README.md), then embed it in the relevant experiment section and complete the comparison log using the actual results. Do not treat the storyboard or reference photographs as AI-generated outputs.
