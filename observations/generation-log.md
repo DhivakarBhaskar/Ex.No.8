@@ -89,3 +89,14 @@ Use this log while completing the practical image-generation activity. The promp
 - [ ] Complete ratings and final reflection after viewing the outputs.
 
 Do not enter invented ratings or observations. The tables are ready for the results from the actual image-generation runs.
+
+
+---
+
+## Update note — 5 December 2026
+
+A standalone red-fox-in-snow image was generated during the current ChatGPT session. It is not yet committed as a binary image in this repository. No standalone sunset generation or complete basic/refined/final image series is verified in the repository at this time.
+
+The repository now includes `images/prompt-progression.svg`, a planning storyboard showing the prompt stages for both experiments. It is not a generated result and must not be scored as one.
+
+**Remaining practical evidence:** add the actual generated fox and sunset image files, record the exact model/settings and prompts used for each, then complete the comparison scores and observations from visual inspection. No scores have been invented.
