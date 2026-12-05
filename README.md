@@ -45,7 +45,9 @@ To analyse reference images, create basic and detailed text prompts, generate im
 
 ### Reference image
 
-![Red fox standing in snow](https://commons.wikimedia.org/wiki/Special:FilePath/Vulpes_vulpes_standing_in_snow.jpg?width=1200)
+![Red fox reference photograph](https://commons.wikimedia.org/wiki/Special:FilePath/Red_Fox_Portrait.jpg?width=1200)
+
+*Reference photo: “Red Fox Portrait” by Chuck Homler / FocusOnWildlife.Me, Wikimedia Commons, CC BY-SA 4.0. [Source and licence](https://commons.wikimedia.org/wiki/File:Red_Fox_Portrait.jpg).*
 
 
 
@@ -125,7 +127,9 @@ Record the actual differences and chosen revision in `observations/generation-lo
 
 ### Reference image
 
-![Waves crashing on rocks at sunset](https://commons.wikimedia.org/wiki/Special:FilePath/Waves_crashing_on_rocks_at_bay_shore_at_sunset_%287611313822%29.jpg?width=1200)
+![Mountain sunset over a lake reference photograph](https://commons.wikimedia.org/wiki/Special:FilePath/Mountain_sunset_over_lake.jpg?width=1200)
+
+*Reference photo: “Mountain sunset over lake” by FUBARMAXUSMC, Wikimedia Commons, CC BY-SA 4.0. [Source and licence](https://commons.wikimedia.org/wiki/File:Mountain_sunset_over_lake.jpg).*
 
 
 
@@ -288,7 +292,7 @@ This experiment provides a structured method for recreating visual characteristi
 
 ## Refined prompt — visual results
 
-The matching visuals are displayed directly below their refined prompts in **[Refined Prompt — Visual Results](images/outputs/README.md)**. Each entry includes its source credit.
+The two reference photographs are embedded directly in this README under their matching experiments. They are sourced examples for visual analysis, not AI-generated outputs.
 
 
 
@@ -302,6 +306,15 @@ The storyboard summarizes how each experiment moves from a short subject descrip
 
 ## Generated-image evidence status
 
-No AI-generated output image is currently verified as committed in this repository. The reference photographs and prompt-progression storyboard are supporting material only; they are not generated experiment results. The six output slots and exact prompts are organized in [`images/generated/README.md`](images/generated/README.md).
+No AI-generated output image is currently verified as committed in this repository. The reference photographs and prompt-progression storyboard are supporting material only; they are not generated experiment results. The six output filenames are listed below. Add each generated image directly to this README under the matching prompt after it has actually been generated; do not describe a reference photograph as an AI-generated result.
 
-After generating each image, save it using the exact filename in [`images/generated/README.md`](images/generated/README.md), then embed it in the relevant experiment section and complete the comparison log using the actual results. Do not treat the storyboard or reference photographs as AI-generated outputs.
+| Output | Filename to use |
+|---|---|
+| Fox — basic | `images/generated/fox-basic.png` |
+| Fox — refined | `images/generated/fox-refined.png` |
+| Fox — final | `images/generated/fox-final.png` |
+| Sunset — basic | `images/generated/sunset-basic.png` |
+| Sunset — refined | `images/generated/sunset-refined.png` |
+| Sunset — final | `images/generated/sunset-final.png` |
+
+Complete the comparison log using the actual generated results.
