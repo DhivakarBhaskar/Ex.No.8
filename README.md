@@ -290,3 +290,18 @@ This experiment provides a structured method for recreating visual characteristi
 
 The matching visuals are displayed directly below their refined prompts in **[Refined Prompt — Visual Results](images/outputs/README.md)**. Each entry includes its source credit.
 
+
+
+---
+
+## Repository visual guide
+
+![Prompt progression storyboard](images/prompt-progression.svg)
+
+The storyboard summarizes how each experiment moves from a short subject description to a more detailed prompt. It is a planning graphic, not evidence of generated outputs.
+
+## Generated-image evidence status
+
+A standalone red-fox image was generated during this update, but the image-generation output is not yet stored as a repository file. The generated sunset image and the six basic/refined/final stage files are also not present as verified repository assets. Therefore, this README does not claim that all six outputs have been generated.
+
+When the image files are added, embed them here and complete the comparison log using the actual results. Do not treat the storyboard or reference photographs as AI-generated outputs.
